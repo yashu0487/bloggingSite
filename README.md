@@ -24,8 +24,3 @@ python run.py
 ```
 
 3. Open http://127.0.0.1:5000
-
-Notes
-
-- Database file `app.db` will be created in the project root.
-- Set `SECRET_KEY` env var in production.
